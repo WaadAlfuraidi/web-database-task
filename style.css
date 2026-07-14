@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.user-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.user-form input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+.user-form button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0077cc;
+    color: white;
+    cursor: pointer;
+}
+
+.user-form button:hover {
+    opacity: 0.85;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+th {
+    background-color: #eeeeee;
+}
+
+.toggle-button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.status-0 {
+    background-color: #d9534f;
+}
+
+.status-1 {
+    background-color: #28a745;
+}
+
+@media (max-width: 650px) {
+
+    .user-form {
+        flex-direction: column;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}

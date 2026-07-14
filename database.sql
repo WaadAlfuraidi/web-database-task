@@ -1,0 +1,13 @@
+CREATE DATABASE web_task
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE web_task;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    status TINYINT(1) NOT NULL DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
